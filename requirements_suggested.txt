@@ -1,0 +1,8 @@
+# Suggested requirements.txt (Account 1 only recommends; the file is owned by the backend member).
+# Versions below are the ones the foundation was tested with; pin once the team has tested together.
+streamlit
+psycopg[binary]>=3.1        # tested with 3.3.10
+bcrypt>=4.0                 # tested with 5.1.0
+python-dotenv>=1.0          # tested with 1.2.4
+openai
+tzdata                      # recommended: Asia/Karachi on Windows (config.py has a UTC+05:00 fallback)
